@@ -5,4 +5,4 @@ Linguagens
 🐍 Python — desenvolvimento ativo
 ☕ Java — desenvolvimento e aprendizado
 🟨 JavaScript — em desenvolvimento
-🌐 HTML/CSS — fundamentos de desenvolvimento web
+
